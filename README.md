@@ -1,4 +1,3 @@
-# TB Chest Xray Classification
 
 # Tuberculosis Detection from Chest X-rays using Deep Learning
 
@@ -37,3 +36,7 @@ Michael Opoku Mbroh
 
 ## Vision
 To deploy AI-powered diagnostic tools in Africa to improve healthcare access.
+ This is a longer-term goal requiring prospective clinical validation and regulatory approval.
+
+## Mathematical Background
+Classification is formulated as binary classification: Normal (0) vs Tuberculosis (1). The model learns a function f(x) that maps a chest X-ray image x to a probability of TB, p = σ(z), where z is the model output and σ is the sigmoid function. Training minimizes binary cross-entropy loss, and performance is evaluated with accuracy, sensitivity (recall), and specificity.
